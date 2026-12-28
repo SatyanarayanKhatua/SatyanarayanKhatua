@@ -262,6 +262,7 @@ Java • Spring Boot • Spring Data JPA • PostgreSQL
 
 - ✅ MCA Graduate
 - ✅ Java Full Stack Developer
+- ✅ Java Automation Testing
 - ✅ Built AI & Full Stack Projects
 - ✅ Daily DSA Practice
 - ✅ Open Source Learner
