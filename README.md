@@ -2,7 +2,7 @@
   <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=32&duration=3500&pause=1000&color=00F7FF&center=true&vCenter=true&width=900&lines=Hi+%F0%9F%91%8B+I'm+Satyanarayan+Khatua;Java+Full+Stack+Developer;Spring+Boot+%7C+React+%7C+AWS;Backend+Engineering+Enthusiast;Always+Learning+Something+New+%F0%9F%9A%80" />
 </p>
 
-<!-- <h1 align="center">Hi 👋, I'm Satyanarayan Khatua</h1> -->
+<!-- <h1 align="center">I'm Satyanarayan Khatua</h1> -->
 
 <h3 align="center">
 Java Full Stack Developer | Spring Boot | React | REST APIs | MySQL | PostgresSQL | DSA Enthusiast | Java Automation Testing | Selenium
